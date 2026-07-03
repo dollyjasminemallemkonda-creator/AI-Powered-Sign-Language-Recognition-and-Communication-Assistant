@@ -1,0 +1,2 @@
+# AI-Powered-Sign-Language-Recognition-and-Communication-Assistant
+AI-Powered Sign Language Recognition and Communication Assistant is an AI-based web application that recognizes sign language gestures in real time using a webcam. It converts gestures into text and speech while providing smart word suggestions, making communication easier and more accessible for deaf and speech-impaired individuals.
